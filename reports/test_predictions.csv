@@ -1,0 +1,907 @@
+handle,problem_contestId,problem_index,problem_name,actual_solved,lr_predicted,lr_probability_solved,rf_predicted,rf_probability_solved
+207_1siuuu,1971,A,My First Sorting Problem,1,1,0.9905338676460859,1,0.88
+207_1siuuu,1971,B,Different String,0,1,0.9902630852960254,1,1.0
+207_1siuuu,1996,A,Legs,1,1,0.9880615604628223,1,1.0
+207_1siuuu,1996,B,Scale,1,1,0.9860380634498737,1,1.0
+207_1siuuu,1996,C,Sort,1,1,0.9657731559732287,1,0.96
+207_1siuuu,1996,D,Fun,1,1,0.940665383128236,1,0.98
+207_1siuuu,1996,E,Decode,1,1,0.9679389885570485,1,1.0
+207_1siuuu,2204,A,Passing the Ball,1,1,0.9875402642626632,1,1.0
+207_1siuuu,2204,B,Right Maximum,1,1,0.9889363187237693,1,1.0
+207_1siuuu,2204,C,Spring,1,1,0.9856716679508388,1,1.0
+207_1siuuu,2204,D,Alternating Path,1,1,0.9997859312717212,1,0.958
+207_1siuuu,2228,A,Marisa Steals Reimu's Takeout,1,1,0.9860380634498737,1,1.0
+207_1siuuu,2228,B,Remilia Plays Soku,1,1,0.9742923054417472,1,0.96375
+207_1siuuu,2228,C1,Cirno and Number (Easy Version),1,1,0.8700605983881194,1,0.65
+207_1siuuu,2228,C2,Cirno and Number (Hard Version),1,1,0.9068888003128679,0,0.48
+207_1siuuu,2228,D,"Sanae, Cross and Color",1,1,0.8872840098211701,0,0.5
+207_1siuuu,2229,A,Slimes on a Line,1,1,0.9857517198715773,1,0.98
+207_1siuuu,2229,B,Absolute Cinema,1,1,0.9895218914048753,1,1.0
+207_1siuuu,2229,C1,We Be Flipping (Easy Version),1,1,0.9800164319584397,1,1.0
+207_1siuuu,2250,A,Threshold Movement,1,1,0.9881988448388874,1,1.0
+207_1siuuu,2250,B,String Construction,1,1,0.9834247885444973,1,0.9954761904761905
+207_1siuuu,2274,A,The Projections of Paco,1,1,0.9959683647349961,1,0.94
+207_1siuuu,2274,B,Prefix,1,1,0.977791538385608,1,0.9875
+207_1siuuu,2284,A1,15K4JR3B (Easy Version),1,1,0.98630124585745,1,0.99
+207_1siuuu,2284,A2,15K4JR3B (Hard Version),1,1,0.98630124585745,1,0.99
+207_1siuuu,2284,B,Introduction to the Niche Internet,1,1,0.9673024036987603,1,0.98
+207_1siuuu,2284,C1,Disgusting + GCD (Constructive Version),1,1,0.93663184494398,1,0.98
+207_1siuuu,2284,C2,Disgusting + GCD (Checker Version),1,1,0.8584207697918663,1,0.95
+Pri8899,1,A,Theatre Square,1,1,0.964328726484387,1,0.98
+Pri8899,4,A,Watermelon,1,1,0.9694692335808148,1,0.99
+Pri8899,25,A,IQ test,1,1,0.9022792876683761,1,0.96
+Pri8899,32,A,Reconnaissance,0,1,0.9677994788755512,1,0.99
+Pri8899,32,B,Borze,1,1,0.9987573363464042,1,1.0
+Pri8899,41,A,Translation,1,1,0.9682245993281772,1,1.0
+Pri8899,45,A,Codecraft III,1,1,0.9624048201053629,1,0.99
+Pri8899,50,A,Domino piling,1,1,0.9658636215277532,1,0.8510436507936506
+Pri8899,52,A,123-sequence,1,1,0.9624048201053629,1,0.99
+Pri8899,59,A,Word,1,1,0.9682245993281772,1,1.0
+Pri8899,61,A,Ultra-Fast Mathematician,1,1,0.9700728671545056,1,1.0
+Pri8899,69,A,Young Physicist,1,1,0.9552757649892523,1,0.99
+Pri8899,71,A,Way Too Long Words,1,1,0.9747258387844925,1,1.0
+Pri8899,80,A,Panoramix's Prediction,1,1,0.9677994788755512,1,0.99
+Pri8899,96,A,Football,1,1,0.960102459057787,1,0.99
+Pri8899,110,A,Nearly Lucky Number,1,1,0.9700728671545056,1,1.0
+Pri8899,112,A,Petya and Strings,1,1,0.9682245993281772,1,1.0
+Pri8899,116,A,Tram,1,1,0.9700728671545056,1,1.0
+Pri8899,118,A,String Task,1,1,0.9500113984828017,1,0.99
+Pri8899,122,A,Lucky Division,1,1,0.9346046733262874,1,0.98
+Pri8899,131,A,cAPS lOCK,1,1,0.9500113984828017,1,0.99
+Pri8899,133,A,HQ9+,1,1,0.9624048201053629,1,0.99
+Pri8899,133,B,Unary,0,1,0.9265198588290919,1,0.97
+Pri8899,136,A,Presents,1,1,0.9700728671545056,1,1.0
+Pri8899,141,A,Amusing Joke,1,1,0.967182171425636,1,1.0
+Pri8899,144,A,Arrival of the General,1,1,0.9700728671545056,1,1.0
+Pri8899,148,A,Insomnia cure,1,1,0.9596632859988737,1,0.99
+Pri8899,151,A,Soft Drinking,1,1,0.9716281914755196,1,1.0
+Pri8899,158,A,Next Round,1,1,0.8738718941428805,1,0.99
+Pri8899,189,A,Cut Ribbon,0,1,0.8917886819054316,1,0.99
+Pri8899,200,B,Drinks,1,1,0.9716281914755196,1,1.0
+Pri8899,228,A,Is your horseshoe on the other hoof?,1,1,0.9700728671545056,1,1.0
+Pri8899,230,A,Dragons,1,1,0.9417084215367708,1,0.99
+Pri8899,230,B,T-primes,0,1,0.8585574995211158,1,0.89
+Pri8899,231,A,Team,1,1,0.9515021311094417,1,0.9977777777777778
+Pri8899,236,A,Boy or Girl,1,1,0.9571234065647211,1,1.0
+Pri8899,237,A,Free Cash,0,1,0.9528674958586378,1,0.99
+Pri8899,262,A,Roma and Lucky Numbers,1,1,0.9700728671545056,1,1.0
+Pri8899,263,A,Beautiful Matrix,1,1,0.9700728671545056,1,1.0
+Pri8899,266,A,Stones on the Table,1,1,0.9700728671545056,1,1.0
+Pri8899,271,A,Beautiful Year,1,1,0.9677994788755512,1,0.99
+Pri8899,281,A,Word Capitalization,1,1,0.9682245993281772,1,1.0
+Pri8899,282,A,Bit++,1,1,0.9700728671545056,1,1.0
+Pri8899,318,A,Even Odds,1,1,0.9716159399178604,1,0.98
+Pri8899,339,A,Helpful Maths,1,1,0.9505883430578911,1,1.0
+Pri8899,344,A,Magnets,1,1,0.9700728671545056,1,1.0
+Pri8899,405,A,Gravity Flip,1,1,0.9417328080775315,1,0.99
+Pri8899,427,A,Police Recruits,1,1,0.9700728671545056,1,1.0
+Pri8899,432,A,Choosing Teams,1,1,0.9534130932043939,1,1.0
+Pri8899,443,A,Anton and Letters,1,1,0.9574807563333595,1,0.99
+Pri8899,466,A,Cheap Travel,0,1,0.9265198588290919,1,0.97
+Pri8899,467,A,George and Accommodation,1,1,0.9700728671545056,1,1.0
+Pri8899,469,A,I Wanna Be the Guy,1,1,0.9548724763425527,1,0.9944444444444442
+Pri8899,472,A,Design Tutorial: Learn from Math,1,1,0.9706280289268308,1,1.0
+Pri8899,479,A,Expression,1,1,0.9519340231872325,1,0.99
+Pri8899,486,A,Calculating Function,1,1,0.9716281914755196,1,1.0
+Pri8899,510,A,Fox And Snake,1,1,0.9700728671545056,1,1.0
+Pri8899,514,A,Chewbaсca and Number,0,1,0.891668657672606,1,0.95
+Pri8899,520,A,Pangram,1,1,0.9682245993281772,1,1.0
+Pri8899,546,A,Soldier and Bananas,1,1,0.961669017570482,1,1.0
+Pri8899,579,A,Raising Bacteria,1,1,0.9607049807015668,1,0.92
+Pri8899,580,A,Kefa and First Steps,1,1,0.9436262531711656,1,1.0
+Pri8899,581,A,Vasya the Hipster,1,1,0.9716281914755196,1,1.0
+Pri8899,617,A,Elephant,1,1,0.9774492758941069,1,0.9975
+Pri8899,630,A,Again Twenty Five!,1,1,0.9690196245372094,1,0.97
+Pri8899,656,A,Da Vinci Powers,0,0,0.3952558799614392,1,0.9
+Pri8899,677,A,Vanya and Fence,1,1,0.9700728671545056,1,1.0
+Pri8899,697,A,Pineapple Incident,1,1,0.9643440080300848,1,0.99
+Pri8899,705,A,Hulk,1,1,0.9700728671545056,1,1.0
+Pri8899,706,B,Interesting drink,1,1,0.915141298738533,1,0.96
+Pri8899,723,A,The New Year: Meeting Friends,1,1,0.970694042602486,1,1.0
+Pri8899,732,A,Buy a Shovel,1,1,0.9457386982197654,1,1.0
+Pri8899,734,A,Anton and Danik,1,1,0.9682245993281772,1,1.0
+Pri8899,745,A,Hongcow Learns the Cyclic Shift,0,1,0.960102459057787,1,0.99
+Pri8899,750,A,New Year and Hurry,1,1,0.9499650512220561,1,0.98
+Pri8899,758,A,Holiday Of Equality,1,1,0.9716281914755196,1,1.0
+Pri8899,785,A,Anton and Polyhedrons,1,1,0.9682245993281772,1,1.0
+Pri8899,791,A,Bear and Big Brother,1,1,0.9700728671545056,1,1.0
+Pri8899,816,A,Karen and Morning,0,1,0.9367515570646767,1,1.0
+Pri8899,913,A,Modular Exponentiation,1,1,0.9643440080300848,1,0.99
+Pri8899,975,A,Aramic script,1,1,0.960102459057787,1,0.99
+Pri8899,977,A,Wrong Subtraction,1,1,0.9700728671545056,1,1.0
+Pri8899,996,A,Hit the Lottery,1,1,0.959844818221225,1,0.9925
+Pri8899,1030,A,In Search of an Easy Problem,1,1,0.9700728671545056,1,1.0
+Pri8899,1092,A,Uniform String,1,1,0.9700728671545056,1,1.0
+Pri8899,1108,A,Two distinct points,0,1,0.9700728671545056,1,1.0
+Pri8899,1108,B,Divisors of Two Integers,1,1,0.8861574036204446,1,0.98
+Pri8899,1154,A,Restoring Three Numbers,1,1,0.9774492758941069,1,0.9975
+Pri8899,1256,A,Payment Without Change,1,1,0.964328726484387,1,0.98
+Pri8899,1325,A,EhAb AnD gCd,1,1,0.9341436203158741,1,0.9683333333333334
+Pri8899,1325,B,CopyCopyCopyCopyCopy,1,1,0.9548724763425527,1,0.9944444444444442
+Pri8899,1328,A,Divisibility Problem,1,1,0.9774492758941069,1,0.9975
+Pri8899,1335,A,Candies and Two Sisters,1,1,0.9774492758941069,1,0.9975
+Pri8899,1352,A,Sum of Round Numbers,1,1,0.9716281914755196,1,1.0
+Pri8899,1399,A,Remove Smallest,1,1,0.9628284205774421,1,0.9908333333333335
+Pri8899,1409,A,Yet Another Two Integers Problem,1,1,0.9658636215277532,1,0.8510436507936506
+Pri8899,1475,A,Odd Divisor,0,1,0.9630968163351489,1,0.98
+Pri8899,1512,A,Spy Detected!,1,1,0.9595904437637912,1,1.0
+Pri8899,1520,B,Ordinary Numbers,0,1,0.9603321076701293,1,0.98
+Pri8899,1520,D,Same Differences,0,1,0.9750197606647543,1,0.99
+Pri8899,1669,A,Division?,1,1,0.9700728671545056,1,1.0
+Pri8899,1669,B,Triple,1,1,0.9690891379901274,1,1.0
+Pri8899,1669,C,Odd/Even Increments,1,1,0.9571829029630368,1,0.9320634920634921
+Pri8899,1676,A,Lucky?,1,1,0.9700728671545056,1,1.0
+Pri8899,1692,A,Marathon,1,1,0.9700728671545056,1,1.0
+Pri8899,1702,A,Round Down the Price,1,1,0.9661032267188424,1,1.0
+Pri8899,1702,D,Not a Cheap String,0,1,0.9435127419321754,1,0.99
+Pri8899,1703,A,YES or YES?,1,1,0.9571234065647211,1,1.0
+Pri8899,1703,B,ICPC Balloons,1,1,0.9766432923023328,1,1.0
+Pri8899,1703,C,Cypher,1,1,0.9571234065647211,1,1.0
+Pri8899,1708,B,Difference of GCDs,0,1,0.9368365718316993,1,0.99
+Pri8899,1742,A,Sum,1,1,0.9700728671545056,1,1.0
+Pri8899,1742,B,Increasing,1,1,0.9534130932043939,1,1.0
+Pri8899,1744,E1,Divisible Numbers (easy version),0,1,0.8226510234849876,1,0.98
+Pri8899,1760,A,Medium Number,1,1,0.9690891379901274,1,1.0
+Pri8899,1772,A,A+B?,1,1,0.9700728671545056,1,1.0
+Pri8899,1791,A,Codeforces Checking,1,1,0.9682245993281772,1,1.0
+Pri8899,1791,B,Following Directions,1,1,0.9863108997453487,1,0.99
+Pri8899,1791,C,Prepend and Append,1,1,0.9732731323621164,1,1.0
+Pri8899,1807,A,Plus or Minus,1,1,0.9700728671545056,1,1.0
+Pri8899,1814,A,Coins,1,1,0.9716281914755196,1,1.0
+Pri8899,1829,A,Love Story,1,1,0.9682245993281772,1,1.0
+Pri8899,1829,B,Blank Space,1,1,0.9700728671545056,1,1.0
+Pri8899,1850,A,To My Critics,1,1,0.9690891379901274,1,1.0
+Pri8899,1857,A,Array Coloring,1,1,0.9658636215277532,1,0.8510436507936506
+Pri8899,1858,A,Buttons,0,1,0.9526571241491802,1,0.9720714285714286
+Pri8899,1866,A,Ambitious Kid,1,1,0.9774492758941069,1,0.9975
+Pri8899,1873,A,Short Sort,1,1,0.9595904437637912,1,1.0
+Pri8899,1873,B,Good Kid,1,1,0.9539767949382675,1,0.984920634920635
+Pri8899,1899,A,Game with Integers,1,1,0.9591868730272164,1,1.0
+Pri8899,1903,A,Halloumi Boxes,1,1,0.9499394682254503,1,1.0
+Pri8899,1915,A,Odd One Out,1,1,0.9687219264457912,1,1.0
+Pri8899,1950,A,"Stair, Peak, or Neither?",1,1,0.9700728671545056,1,1.0
+Pri8899,1950,B,Upscaling,1,1,0.9700728671545056,1,1.0
+Pri8899,1950,C,Clock Conversion,1,1,0.9716281914755196,1,1.0
+Pri8899,1950,E,Nearly Shortest Repeating Substring,0,1,0.7653081356616693,1,0.97
+Pri8899,1985,A,Creating Words,1,1,0.9682245993281772,1,1.0
+Pri8899,1996,A,Legs,1,1,0.961235214907986,1,1.0
+Pri8899,1999,A,A+B Again?,1,1,0.9716281914755196,1,1.0
+Pri8899,2009,A,Minimize!,1,1,0.9694692335808148,1,0.99
+Pri8899,2009,B,osu!mania,1,1,0.9595904437637912,1,1.0
+Pri8899,2044,A,Easy Problem,1,1,0.9694692335808148,1,0.99
+Pri8899,2117,A,False Alarm,1,1,0.9548724763425527,1,0.9944444444444442
+Pri8899,2117,B,Shrink,1,1,0.9661032267188424,1,1.0
+Pri8899,2126,A,Only One Digit,1,1,0.961669017570482,1,1.0
+Pri8899,2167,A,Square?,1,1,0.9767021920172583,1,1.0
+Pri8899,2167,B,Your Name,1,1,0.973890940080693,1,1.0
+Pri8899,2167,C,Isamatdin and His Magic Wand!,1,1,0.9342860813821288,1,1.0
+Pri8899,2167,D,Yet Another Array Problem,1,1,0.9226594905956065,1,1.0
+Pri8899,2176,A,Operations with Inversions,1,1,0.9571829029630368,1,0.9320634920634921
+Pri8899,2200,A,Eating Game,1,1,0.9640039944390975,1,0.9836111111111111
+Pri8899,2200,B,Deletion Sort,0,1,0.9477286577219405,1,1.0
+Pri8899,2204,A,Passing the Ball,1,1,0.9595904437637912,1,1.0
+Pri8899,2204,B,Right Maximum,1,1,0.9640039944390975,1,0.9836111111111111
+Pri8899,2211,A,Antimedian Deletion,1,1,0.9716281914755196,1,1.0
+Pri8899,2231,A,Construct an Array,1,1,0.9661032267188424,1,1.0
+Pri8899,2241,A,Divide and Conquer,1,1,0.9556967344325272,1,0.9340753968253968
+Pri8899,2241,B,Good times Good times,1,1,0.9524110007682528,1,0.96
+Pri8899,2254,A,Riptide,1,1,0.9690891379901274,1,1.0
+Pri8899,2256,A,Three Numbers on the Blackboard,1,1,0.9767021920172583,1,1.0
+Pri8899,2266,A,Good Contest,1,1,0.9640039944390975,1,0.9836111111111111
+Pri8899,2266,B,Three Piles,1,1,0.9526571241491802,1,0.9720714285714286
+Pri8899,2267,A,Turn Into a Palindrome,1,1,0.9617956805076021,1,0.9902777777777777
+Pri8899,2267,B,Fashionable Array,0,1,0.9528187781838289,1,0.98
+Pri8899,2275,A,In Search of Convenience,1,1,0.9863108997453487,1,0.99
+Pri8899,2276,A,Perfect Sandwiches,0,1,0.9658636215277532,1,0.8510436507936506
+Pri8899,2277,A,Subset Selecting,0,1,0.9640039944390975,1,0.9836111111111111
+Pri8899,2283,A,Numbers on the Board,1,1,0.9694998512772091,1,0.9051349206349205
+Pri8899,2283,B,Rhythmic String,1,1,0.9581841895996637,1,0.82
+Pri8899,2285,A,Composite Permutation,1,1,0.9678580191635556,1,0.9975
+Weak__Duck,1000,A,Codehorses T-shirts,1,1,0.9497393772632458,1,0.98
+Weak__Duck,1373,D,Maximum Sum on Even Positions,1,1,0.86589796182239,1,0.84
+Weak__Duck,2030,B,Minimise Oneness,1,1,0.9851907499398727,1,0.99
+Weak__Duck,2204,A,Passing the Ball,1,1,0.9819873806642957,1,0.99
+Weak__Duck,2204,B,Right Maximum,1,1,0.9839955262632043,1,1.0
+Weak__Duck,2204,C,Spring,1,1,0.9793034669736196,1,0.985
+Weak__Duck,2211,A,Antimedian Deletion,1,1,0.9874405486581236,1,0.9020000000000001
+Weak__Duck,2211,B,Mickey Mouse Constructive,1,1,0.9520135889225847,1,0.98
+Weak__Duck,2220,A,Blocked,1,1,0.9834616439487907,1,1.0
+Weak__Duck,2220,B,OIE Excursion,0,1,0.9598659173096489,1,0.97
+Weak__Duck,2224,A,Zhily and Array Operating,1,1,0.9771233520242141,1,1.0
+Weak__Duck,2224,B,Zhily and Mex and Max,1,1,0.9443768450306678,1,0.93
+Weak__Duck,2228,A,Marisa Steals Reimu's Takeout,1,1,0.9798293738727095,1,0.92
+Weak__Duck,2228,B,Remilia Plays Soku,1,1,0.9630561286916354,1,1.0
+Weak__Duck,2228,C1,Cirno and Number (Easy Version),0,1,0.8216088131843524,0,0.43
+Weak__Duck,2244,C,Stepan and Permutation,1,1,0.965371062721461,1,0.98
+Weak__Duck,2244,D,Yaroslav and Productivity,1,1,0.9227519181522514,0,0.3
+Weak__Duck,2257,A,Creating Abbreviations,1,1,0.9848169164135424,1,1.0
+Weak__Duck,2257,B,Gigantomachy,1,1,0.990050609983376,1,0.9484117100220039
+Weak__Duck,2257,C,Spying on the Beaver,1,1,0.9709458958426592,1,0.98
+Weak__Duck,2280,A,Are They the Same?,1,1,0.9714300330280334,1,0.96
+Weak__Duck,2280,B,Secret String Patterns,1,1,0.9592333967226404,1,0.99
+kitkat_769,29,C,Mail Stamps,1,1,0.9898468441591621,1,0.97
+kitkat_769,29,D,Ant on the Tree,1,1,0.9560533374024236,1,0.8996666666666667
+kitkat_769,102,A,Clothes,0,1,0.9936653313804352,1,1.0
+kitkat_769,161,D,Distance in Tree,1,1,0.9781725809218923,1,1.0
+kitkat_769,339,D,Xenia and Bit Operations,1,1,0.9838134047586073,1,0.93
+kitkat_769,372,B,Counting Rectangles is Fun,1,1,0.963505770751507,1,0.8825
+kitkat_769,372,E,Drawing Circles is Fun,0,1,0.901931805609379,1,0.96
+kitkat_769,387,B,George and Round,0,1,0.9913818770328129,1,0.99
+kitkat_769,440,D,Berland Federalization,1,1,0.928157296197415,1,0.986
+kitkat_769,468,B,Two Sets,1,1,0.9998132312963405,1,0.99
+kitkat_769,474,F,Ant colony,1,1,0.9637515761458966,1,0.99
+kitkat_769,600,E,Lomsat gelral,1,1,0.961657607530854,1,0.95
+kitkat_769,607,B,Zuma,1,1,0.9734168958505715,1,0.96
+kitkat_769,812,C,Sagheer and Nubian Market,1,1,0.9872113266779454,1,0.97
+kitkat_769,818,F,Level Generation,1,1,0.939266881769922,1,0.97
+kitkat_769,838,B,Diverging Directions,1,1,0.9696070168832809,1,0.97
+kitkat_769,847,E,Packmen,1,1,0.9722903729967144,1,0.85
+kitkat_769,888,E,Maximum Subsequence,1,1,0.97939983289853,1,0.92
+kitkat_769,920,E,Connected Components?,1,1,0.9837407147393784,1,1.0
+kitkat_769,940,D,Alena And The Heater,1,1,0.9803153007818269,1,0.95
+kitkat_769,985,B,Switches and Lamps,0,1,0.9941236533407407,1,0.98
+kitkat_769,989,C,A Mist of Florescence,1,1,0.974933115744464,1,0.9416666666666665
+kitkat_769,1000,G,Two-Paths,1,1,0.8365968795100368,1,0.95
+kitkat_769,1043,F,Make It One,1,1,0.917459711154897,1,0.92
+kitkat_769,1073,F,Choosing Two Paths,1,1,0.8486015397413543,1,0.92
+kitkat_769,1140,G,Double Tree,1,1,0.8715060597430381,1,0.92
+kitkat_769,1142,B,Lynyrd Skynyrd,1,1,0.9744199507458058,1,0.99
+kitkat_769,1179,C,Serge and Dining Room,1,1,0.9990675615051501,1,0.91
+kitkat_769,1181,D,Irrigation,1,1,0.9238429023600295,1,0.93
+kitkat_769,1187,E,Tree Painting,1,1,0.9566603358341099,1,1.0
+kitkat_769,1225,B1,TV Subscriptions (Easy Version),0,1,0.9963268253671965,1,0.99
+kitkat_769,1234,D,Distinct Characters Queries,1,1,0.9907786946074342,1,0.88
+kitkat_769,1387,A,Graph,0,1,0.7992454128130265,1,0.9
+kitkat_769,1387,B1,Village (Minimum),1,1,0.6953556289393926,1,0.94
+kitkat_769,1394,D,Boboniu and Jianghu,1,1,0.6643114246855358,1,0.89
+kitkat_769,1402,C,Star Trek,0,1,0.7378460519282952,1,0.92
+kitkat_769,1521,D,Nastia Plays with a Tree,1,1,0.8334062900139775,1,0.72
+kitkat_769,1528,A,Parsa's Humongous Tree,1,1,0.978796235703344,1,0.89
+kitkat_769,1547,G,How Many Paths?,1,1,0.9596589312299567,1,1.0
+kitkat_769,1637,D,Yet Another Minimization Problem,1,1,0.9696763466524734,1,0.89
+kitkat_769,1689,C,Infected Tree,1,1,0.9862735871636105,1,0.99
+kitkat_769,1713,E,Cross Swapping,1,1,0.964010561432519,1,0.91
+kitkat_769,1810,E,Monsters,1,1,0.9665930178862399,1,0.98
+kitkat_769,1824,B2,LuoTianyi and the Floating Islands (Hard Version),1,1,0.9526267116792472,1,0.95
+kitkat_769,1833,E,Round Dance,1,1,0.9945776933616507,1,0.96
+kitkat_769,1843,F2,Omsk Metro (hard version),1,1,0.9486289878620598,1,0.98
+kitkat_769,1866,G,Grouped Carriages,1,1,0.9402472159456603,1,1.0
+kitkat_769,1872,F,Selling a Menagerie,1,1,0.9875754087734067,1,0.98
+kitkat_769,1881,F,Minimum Maximum Distance,1,1,0.986571968810438,1,0.97
+kitkat_769,1903,D1,Maximum And Queries (easy version),1,1,0.9578863522453474,1,0.99
+kitkat_769,1923,E,Count Paths,1,1,0.97999179556266,1,0.98
+kitkat_769,1997,B,Make Three Regions,0,1,0.9952963776352196,1,0.99
+kitkat_769,2043,A,Coin Transformation,1,1,0.9976582677743674,1,1.0
+kitkat_769,2043,B,Digits,1,1,0.995441848236659,1,0.99
+kitkat_769,2043,C,Sums on Segments,1,1,0.9734517605001731,1,0.98
+kitkat_769,2043,D,Problem about GCD,1,1,0.9707122226437026,1,0.9
+kitkat_769,2053,D,Refined Product Optimality,1,1,0.999676626429187,1,0.92
+kitkat_769,2057,A,MEX Table,1,1,0.9975308976511524,1,1.0
+kitkat_769,2057,B,Gorilla and the Exam,0,1,0.9954075751962105,1,1.0
+kitkat_769,2057,C,Trip to the Olympiad,0,1,0.9797082109865644,1,1.0
+kitkat_769,2057,D,Gifts Order,0,1,0.9770863075086446,1,0.93
+kitkat_769,2057,E1,Another Exercise on Graphs (Easy Version),1,1,0.9257360189390575,1,0.89
+kitkat_769,2057,E2,Another Exercise on Graphs (hard version),0,1,0.9347252543291449,1,0.84
+kitkat_769,2112,A,Race,1,1,0.9978283266956348,1,1.0
+kitkat_769,2112,B,Shrinking Array,1,1,0.9923463466562527,1,1.0
+kitkat_769,2112,C,Coloring Game,1,1,0.9856630973111241,1,0.99
+kitkat_769,2112,D,Reachability and Tree,1,1,0.9794232847724448,1,0.755
+kitkat_769,2112,E,Tree Colorings,1,1,0.9534372146043153,1,0.95
+kitkat_769,2112,F,Variables and Operations,0,1,0.8055880292929144,1,0.86
+kitkat_769,2121,A,Letter Home,0,1,0.9976582677743674,1,1.0
+kitkat_769,2125,A,Difficult Contest,1,1,0.9963728133653713,1,1.0
+kitkat_769,2125,B,Left and Down,1,1,0.997152215662579,1,1.0
+kitkat_769,2125,C,Count Good Numbers,1,1,0.996470768550489,1,0.99
+kitkat_769,2125,D,Segments Covering,1,1,0.9862309855561667,1,0.95
+kitkat_769,2125,E,Sets of Complementary Sums,0,1,0.9126851219273966,1,0.97
+kitkat_769,2125,F,Timofey and Docker,0,1,0.670262289922304,1,0.82
+kitkat_769,2126,A,Only One Digit,1,1,0.9970379814105018,1,1.0
+kitkat_769,2126,B,No Casino in the Mountains,1,1,0.9968915760334907,1,1.0
+kitkat_769,2126,C,I Will Definitely Make It,1,1,0.9941920213679546,1,1.0
+kitkat_769,2126,D,This Is the Last Time,1,1,0.9942983575063992,1,1.0
+kitkat_769,2126,E,"G-C-D, Unlucky!",1,1,0.9907892489623686,1,1.0
+kitkat_769,2126,F,"1-1-1, Free Tree!",0,1,0.9618299243998617,1,0.96
+kitkat_769,2126,G1,Big Wins! (easy version),1,1,0.9614403640219951,1,0.97
+kitkat_769,2126,G2,Big Wins!  (hard version),0,1,0.9247132004159463,1,0.9
+kitkat_769,2144,A,Cut the Array,1,1,0.9955879160539759,1,1.0
+kitkat_769,2144,B,Maximum Cost Permutation,1,1,0.9936178269875572,1,1.0
+kitkat_769,2144,C,Non-Descending Arrays,1,1,0.9953867640502471,1,1.0
+kitkat_769,2144,D,Price Tags,1,1,0.9728905476232375,1,0.91
+kitkat_769,2144,F,Bracket Groups,0,1,0.755304959657068,1,0.88
+kitkat_769,2178,A,Yes or Yes,1,1,0.9970481280138667,1,0.99
+kitkat_769,2178,B,Impost or Sus,1,1,0.9947121613603508,1,1.0
+kitkat_769,2178,C,First or Second,1,1,0.9899565344175959,1,1.0
+kitkat_769,2178,E,Flatten or Concatenate,1,1,0.9062423059701473,1,0.68
+kitkat_769,2178,F,Conquer or of Forest,1,1,0.953901351591956,1,0.98
+kitkat_769,2183,D1,Tree Coloring (Easy Version),1,1,0.978825350043806,1,0.98
+kitkat_769,2189,A,Table with Numbers,1,1,0.9964898896081257,1,1.0
+kitkat_769,2189,B,The Curse of the Frog,1,1,0.9903463904705146,1,1.0
+kitkat_769,2189,C1,XOR Convenience (Easy Version),1,1,0.9916379242696034,1,1.0
+kitkat_769,2189,C2,XOR-convenience (Hard Version),0,1,0.9732841653840021,1,0.9490000000000001
+kitkat_769,2189,D1,Little String (Easy Version),1,1,0.9630353045111731,1,0.95
+kitkat_769,2189,D2,Little String (Hard Version),0,1,0.9277069409432886,1,0.93
+kitkat_769,2205,B,Simons and Cakes for Success,0,1,0.9978283266956348,1,1.0
+kitkat_769,2225,A,A Number Between Two Others,1,1,0.9973726927732592,1,1.0
+kitkat_769,2225,B,Alternating String,1,1,0.9952126612687332,1,0.99
+kitkat_769,2225,C,Red-Black Pairs,1,1,0.9937093924871861,1,1.0
+kitkat_769,2225,D,Exceptional Segments,1,1,0.9873410380192047,1,1.0
+kitkat_769,2225,E,Covering Points with Circles,1,1,0.9705607650170817,1,0.97
+kitkat_769,2225,F,String Cutting,0,1,0.8482058453444961,1,0.82
+kitkat_769,2238,A,Another Puzzle from Papyrus,1,1,0.9972838184426852,1,1.0
+kitkat_769,2238,B,Crimson Triples,1,1,0.9968104946496424,1,1.0
+kitkat_769,2238,C,Village Guilds,1,1,0.9913944449500006,1,1.0
+kitkat_769,2238,D,Storming Arasaka,1,1,0.9822866382460484,1,1.0
+kitkat_769,2238,E,Cake Trial,1,1,0.9371400633973253,1,0.96
+kitkat_769,2240,A,Another Popcount Problem,1,1,0.9972246342395388,1,1.0
+kitkat_769,2240,B,AI Finds Nothing Here,1,1,0.9974266288833236,1,1.0
+kitkat_769,2246,A,farmpiggie and Subset Sum,1,1,0.9973917312355957,1,1.0
+kitkat_769,2246,B,ezraft and Array,1,1,0.9956755384539431,1,0.99
+kitkat_769,2246,C,0mar and Alternating Sums,1,1,0.9941657340741007,1,1.0
+kitkat_769,2246,D,diss_quack and Array Game,1,1,0.9302251256376024,1,0.88
+kitkat_769,2250,A,Threshold Movement,1,1,0.9970379814105018,1,1.0
+kitkat_769,2250,B,String Construction,1,1,0.995824613513109,1,1.0
+kitkat_769,2252,A,Boss Fight,1,1,0.9978471877017995,1,1.0
+kitkat_769,2252,B,Always Changing,1,1,0.9936663493430877,1,0.99
+kitkat_769,2252,C,Risky Tower,1,1,0.9836865372895378,1,0.99
+kitkat_769,2252,D,Array Replacement,1,1,0.9764872695113932,1,0.98
+kitkat_769,2252,E,Generational Triplets,1,1,0.968940114740963,1,0.99
+kitkat_769,2256,A,Three Numbers on the Blackboard,1,1,0.9982252662497779,1,1.0
+kitkat_769,2256,B,Domino Tiles,1,1,0.9965226126498824,1,0.99
+kitkat_769,2261,A,"Hey, It's Me, Souvlakity",1,1,0.9975879539769675,1,1.0
+kitkat_769,2261,B,What's the Capital of France?,1,1,0.9944339090741866,1,0.99
+kitkat_769,2261,C,I Know About a Million Things,1,1,0.9961382756603141,1,1.0
+kitkat_769,2261,D1,"Come Be My Friend, Don't Be So Scared (Easy Version)",1,1,0.9878076169082614,1,1.0
+kitkat_769,2261,D2,"Come Be My Friend, Don't Be So Scared (Hard Version)",1,1,0.9568164620791285,1,0.89
+kitkat_769,2261,E,What Does the Cow Say?,1,1,0.9696926685736001,1,0.96
+kitkat_769,2263,A,Min Max Game,1,1,0.9974519952219961,1,1.0
+kitkat_769,2263,B,Min Matrices,1,1,0.9966996158568112,1,1.0
+kitkat_769,2267,A,Turn Into a Palindrome,1,1,0.9970481280138667,1,0.99
+kitkat_769,2267,B,Fashionable Array,1,1,0.9963228553041874,1,1.0
+kitkat_769,2267,C,GCD Treasury,1,1,0.9911959720560201,1,1.0
+kitkat_769,2267,D,Backrooms Hill,1,1,0.9832592071763749,1,1.0
+kitkat_769,2267,E,Clean Substrings,1,1,0.98353921062883,1,0.97
+kitkat_769,2267,F1,XOR Transformations (Easy Version),1,1,0.9723644349483053,1,0.97
+kitkat_769,2274,A,The Projections of Paco,1,1,0.9989940081248491,1,0.99
+kitkat_769,2275,G,Copper Squander,1,1,0.9648314618869839,1,0.95
+rishi.amaravathi123,91,B,Queue,1,1,0.9515137041082216,1,0.94
+rishi.amaravathi123,148,D,Bag of mice,1,1,0.8582727118236092,1,0.86
+rishi.amaravathi123,251,A,Points on Line,1,1,0.9737385131018244,1,1.0
+rishi.amaravathi123,280,C,Game on Tree,1,1,0.6774422284051869,1,0.75
+rishi.amaravathi123,368,B,Sereja and Suffixes,1,1,0.9834714479593044,1,0.975
+rishi.amaravathi123,372,A,Counting Kangaroos is Fun,1,1,0.8949759778446976,1,0.72
+rishi.amaravathi123,377,A,Maze,1,1,0.955400797824559,1,0.9566666666666666
+rishi.amaravathi123,414,B,Mashmokh and ACM,1,1,0.9590804686499484,1,0.99
+rishi.amaravathi123,427,C,Checkposts,1,1,0.9534511606248482,1,0.94
+rishi.amaravathi123,455,A,Boredom,1,1,0.9472091639339913,1,0.96
+rishi.amaravathi123,460,C,Present,1,1,0.8887622533732727,1,0.84
+rishi.amaravathi123,474,D,Flowers,1,1,0.9179707501123414,1,0.97
+rishi.amaravathi123,519,D,A and B and Interesting Substrings,1,1,0.9275778575410178,1,0.86
+rishi.amaravathi123,567,A,Lineland Mail,1,1,0.9771347325679882,1,0.84
+rishi.amaravathi123,607,A,Chain Reaction,1,1,0.9147004623661752,1,0.86
+rishi.amaravathi123,608,B,Hamming Distance Sum,1,1,0.9623639824574434,1,0.97
+rishi.amaravathi123,632,C,The Smallest String Concatenation,1,1,0.9193513458707774,1,0.9733333333333334
+rishi.amaravathi123,665,C,Simple Strings,1,1,0.9463900841965627,1,1.0
+rishi.amaravathi123,670,D2,Magic Powder - 2,1,1,0.9231927696681296,1,0.95
+rishi.amaravathi123,687,B,Remainders Game,1,1,0.7032318557686505,1,0.66
+rishi.amaravathi123,706,B,Interesting drink,1,1,0.9650093639693264,1,0.99
+rishi.amaravathi123,799,B,T-shirt buying,1,1,0.9628854577356913,1,1.0
+rishi.amaravathi123,813,C,The Tag Game,1,1,0.9480042195519633,1,0.96
+rishi.amaravathi123,919,E,Congruence Equation,1,1,0.5385723183673327,1,0.6
+rishi.amaravathi123,960,B,Minimize the error,1,1,0.9424378278199976,1,0.97
+rishi.amaravathi123,982,C,Cut 'em all!,1,1,0.9242417337069357,1,0.97
+rishi.amaravathi123,1034,A,Enlarge GCD,1,1,0.8830291923847404,1,0.87
+rishi.amaravathi123,1037,D,Valid BFS?,0,1,0.9400836555316991,1,0.97
+rishi.amaravathi123,1063,B,Labyrinth,1,1,0.9276431487978846,1,0.93
+rishi.amaravathi123,1077,D,Cutting Out,1,1,0.9207614619595571,1,0.8
+rishi.amaravathi123,1084,C,The Fair Nut and String,1,1,0.9504520067552314,1,0.97
+rishi.amaravathi123,1093,D,Beautiful Graph,1,1,0.9480042195519633,1,0.96
+rishi.amaravathi123,1101,C,Division and Union,1,1,0.951083771797585,1,0.93
+rishi.amaravathi123,1106,D,Lunar New Year and a Wander,1,1,0.9672925799970001,1,0.99
+rishi.amaravathi123,1139,C,Edgy Trees,1,1,0.9653803627181995,1,0.97
+rishi.amaravathi123,1143,C,Queen,1,1,0.9609407193903325,1,1.0
+rishi.amaravathi123,1157,C2,Increasing Subsequence (hard version),1,1,0.8911203899915893,1,0.97
+rishi.amaravathi123,1166,A,Silent Classroom,1,1,0.9865206196149862,1,0.99
+rishi.amaravathi123,1167,B,Lost Numbers,0,1,0.8859320461014335,1,0.96
+rishi.amaravathi123,1187,E,Tree Painting,1,1,0.8079649055979186,0,0.5
+rishi.amaravathi123,1203,D2,Remove the Substring (hard version),1,1,0.8460976069915142,1,0.84
+rishi.amaravathi123,1227,B,Box,1,1,0.9659318999541159,1,1.0
+rishi.amaravathi123,1234,D,Distinct Characters Queries,1,1,0.9534444487966532,1,0.9533333333333335
+rishi.amaravathi123,1285,B,Just Eat It!,1,1,0.936858427571774,1,1.0
+rishi.amaravathi123,1305,C,Kuroni and Impossible Calculation,1,1,0.9268817699591575,1,0.99
+rishi.amaravathi123,1325,A,EhAb AnD gCd,1,1,0.9731721448186853,1,1.0
+rishi.amaravathi123,1325,C,Ehab and Path-etic MEXs,1,1,0.8980743149327396,1,1.0
+rishi.amaravathi123,1349,A,Orac and LCM,1,1,0.942844713147747,1,0.99
+rishi.amaravathi123,1364,B,Most socially-distanced subsequence,1,1,0.9594105878911655,1,0.98
+rishi.amaravathi123,1366,D,Two Divisors,1,1,0.7755737477673866,1,0.8325
+rishi.amaravathi123,1372,B,Omkar and Last Class of Math,1,1,0.944281753809871,1,1.0
+rishi.amaravathi123,1380,A,Three Indices,1,1,0.9873902361858773,1,0.96
+rishi.amaravathi123,1393,B,Applejack and Storages,1,1,0.9216622029187395,1,1.0
+rishi.amaravathi123,1398,C,Good Subarrays,1,1,0.9507686025211488,1,0.98
+rishi.amaravathi123,1418,C,Mortal Kombat Tower,1,1,0.9381378549779797,1,0.94
+rishi.amaravathi123,1418,D,Trash Problem,1,1,0.8325211005488695,1,0.84
+rishi.amaravathi123,1420,B,Rock and Lever,1,1,0.9763027757430671,1,0.98
+rishi.amaravathi123,1437,C,Chef Monocarp,1,1,0.9988738575143803,1,0.91
+rishi.amaravathi123,1446,B,Catching Cheaters,1,1,0.892564612519785,1,0.92
+rishi.amaravathi123,1458,A,Row GCD,1,1,0.9274725507906425,1,0.99
+rishi.amaravathi123,1466,D,13th Labour of Heracles,1,1,0.9214294231244811,1,0.95
+rishi.amaravathi123,1485,C,Floor and Mod,1,1,0.8484606008454795,1,0.88
+rishi.amaravathi123,1486,D,Max Median,1,1,0.8095097036490723,1,0.79
+rishi.amaravathi123,1490,G,Old Floppy Drive,1,1,0.8896880928493411,1,0.78
+rishi.amaravathi123,1491,D,Zookeeper and The Infinite Zoo,1,1,0.8018174571621062,1,0.75
+rishi.amaravathi123,1491,H,Yuezheng Ling and Dynamic Tree,0,0,0.17320589230388117,1,0.67
+rishi.amaravathi123,1498,B,Box Fitting,1,1,0.9515149535317372,1,0.79
+rishi.amaravathi123,1516,C,Baby Ehab Partitions Again,1,1,0.8869801348239701,1,0.89
+rishi.amaravathi123,1519,C,Berland Regional,1,1,0.920503552154515,1,0.99
+rishi.amaravathi123,1520,E,Arranging The Sheep,1,1,0.9461066056381092,1,0.99
+rishi.amaravathi123,1520,F1,Guess the K-th Zero (Easy version),1,1,0.827952556825339,1,0.8466666666666666
+rishi.amaravathi123,1527,B1,Palindrome Game (easy version),1,1,0.9527505255483473,1,1.0
+rishi.amaravathi123,1528,B,Kavi on Pairing Duty,1,1,0.941170272664397,1,0.93
+rishi.amaravathi123,1541,B,Pleasant Pairs,1,1,0.9500701152569259,1,1.0
+rishi.amaravathi123,1543,A,Exciting Bets,1,1,0.9775619236485261,1,1.0
+rishi.amaravathi123,1547,E,Air Conditioners,1,1,0.9597955862167018,1,0.95
+rishi.amaravathi123,1557,C,Moamen and XOR,1,1,0.9662399211757761,1,0.97
+rishi.amaravathi123,1561,C,Deep Down Below,1,1,0.9390237913180036,1,0.94
+rishi.amaravathi123,1562,C,Rings,1,1,0.9365270392569252,1,0.975
+rishi.amaravathi123,1569,C,Jury Meeting,1,1,0.9663735271334178,1,0.97
+rishi.amaravathi123,1582,D,"Vupsen, Pupsen and 0",1,1,0.9209640399605271,1,0.9125
+rishi.amaravathi123,1594,D,The Number of Imposters,1,1,0.9344281451259021,1,0.835
+rishi.amaravathi123,1598,C,Delete Two Elements,1,1,0.9778108376426959,1,0.98
+rishi.amaravathi123,1598,D,Training Session,1,1,0.9759655657908528,1,0.91
+rishi.amaravathi123,1634,D,Finding Zero,1,1,0.6448375925191244,1,0.65
+rishi.amaravathi123,1635,C,Differential Sorting,1,1,0.9487393966498032,1,1.0
+rishi.amaravathi123,1635,D,Infinite Set,1,1,0.9229101642740974,1,0.8
+rishi.amaravathi123,1646,C,Factorials and Powers of Two,1,1,0.9021359780932251,1,0.97
+rishi.amaravathi123,1656,B,Subtract Operation,1,1,0.981006974102875,1,1.0
+rishi.amaravathi123,1659,B,Bit Flipping,1,1,0.9292211093064286,1,1.0
+rishi.amaravathi123,1669,H,Maximal AND,1,1,0.9550343432420487,1,0.98
+rishi.amaravathi123,1671,C,Dolce Vita,1,1,0.9397757542394498,1,0.99
+rishi.amaravathi123,1673,C,Palindrome Basis,1,1,0.9137030772071973,1,0.99
+rishi.amaravathi123,1676,H2,Maximum Crossings (Hard Version),1,1,0.9610660921887874,0,0.37
+rishi.amaravathi123,1688,B,Patchouli's Magical Talisman,0,1,0.9777626778318909,1,0.98
+rishi.amaravathi123,1690,F,Shifting String,1,1,0.9109626138415621,1,0.88
+rishi.amaravathi123,1691,D,Max GEQ Sum,0,1,0.8543603821618321,1,0.82
+rishi.amaravathi123,1697,C,awoo's Favorite Problem,1,1,0.9038710291659952,1,0.95
+rishi.amaravathi123,1715,C,Monoblock,1,1,0.9481015999275788,1,0.92
+rishi.amaravathi123,1728,C,Digital Logarithm,1,1,0.9539836899704739,1,0.99
+rishi.amaravathi123,1731,C,Even Subarrays,1,1,0.9269318966969098,1,0.92
+rishi.amaravathi123,1732,C1,Sheikh (Easy version),1,1,0.8400132151692804,1,0.8
+rishi.amaravathi123,1734,D,Slime Escape,0,1,0.8931706002462182,1,0.92
+rishi.amaravathi123,1741,E,Sending a Sequence Over the Network,1,1,0.9340809715260548,1,0.97
+rishi.amaravathi123,1743,B,Permutation Value,1,1,0.9794150853055642,1,1.0
+rishi.amaravathi123,1743,D,Problem with Random Tests,1,1,0.8299434716108366,1,0.95
+rishi.amaravathi123,1744,E1,Divisible Numbers (easy version),1,1,0.9222543927800525,1,0.98
+rishi.amaravathi123,1744,E2,Divisible Numbers (hard version),1,1,0.8218883092782241,1,0.77
+rishi.amaravathi123,1748,C,Zero-Sum Prefixes,1,1,0.8735236616692607,1,0.96
+rishi.amaravathi123,1750,D,Count GCD,1,1,0.9151979764385819,1,0.85
+rishi.amaravathi123,1753,B,Factorial Divisibility,1,1,0.9274725507906425,1,0.99
+rishi.amaravathi123,1753,C,Wish I Knew How to Sort,1,1,0.8415417954919836,1,0.89
+rishi.amaravathi123,1759,G,Restore the Permutation,1,1,0.785292909412576,1,0.71
+rishi.amaravathi123,1766,D,Lucky Chains,1,1,0.9274725507906425,1,0.99
+rishi.amaravathi123,1771,B,Hossam and Friends,0,1,0.930645876876641,1,1.0
+rishi.amaravathi123,1775,B,Gardener and the Array,1,1,0.9553464456206107,1,1.0
+rishi.amaravathi123,1777,C,Quiz Master,1,1,0.8925230972220186,1,0.95
+rishi.amaravathi123,1778,B,The Forbidden Permutation,1,1,0.9569501963658475,1,0.99
+rishi.amaravathi123,1788,D,Moving Dots,1,1,0.8461242909344918,1,0.74
+rishi.amaravathi123,1792,D,Fixed Prefix Permutations,1,1,0.9554468741680014,1,0.91
+rishi.amaravathi123,1794,C,Scoring Subsequences,1,1,0.949744598063121,1,0.99
+rishi.amaravathi123,1794,D,Counting Factorizations,1,1,0.8821719290649161,1,0.82
+rishi.amaravathi123,1795,C,Tea Tasting,1,1,0.9394127735896071,1,0.96
+rishi.amaravathi123,1795,D,Triangle Coloring,1,1,0.957798855502005,1,0.99
+rishi.amaravathi123,1796,C,Maximum Set,1,1,0.9269710566507374,1,0.96
+rishi.amaravathi123,1798,C,Candy Store,1,1,0.868290951842565,1,0.89
+rishi.amaravathi123,1798,D,Shocking Arrangement,1,1,0.8838082046454732,1,0.95
+rishi.amaravathi123,1801,B,Buying gifts,1,1,0.889678890117552,1,0.87
+rishi.amaravathi123,1804,C,Pull Your Luck,1,1,0.8856298369169429,1,0.99
+rishi.amaravathi123,1806,C,Sequence Master,1,1,0.8951398738014452,1,0.9108333333333333
+rishi.amaravathi123,1820,B,JoJo's Incredible Adventures,1,1,0.9829525851322815,1,0.9975
+rishi.amaravathi123,1821,B,Sort the Subarray,1,1,0.9611099141317567,1,1.0
+rishi.amaravathi123,1824,B1,LuoTianyi and the Floating Islands (Easy Version),1,1,0.9024056891713699,1,0.87
+rishi.amaravathi123,1827,A,Counting Orders,1,1,0.9876960565459575,1,1.0
+rishi.amaravathi123,1829,H,Don't Blame Me,1,1,0.9385972231243324,1,0.97
+rishi.amaravathi123,1832,B,Maximum Sum,1,1,0.9762677654216957,1,1.0
+rishi.amaravathi123,1833,F,Ira and Flamenco,1,1,0.9323871411886356,1,0.96
+rishi.amaravathi123,1837,D,Bracket Coloring,1,1,0.9202771754400905,1,1.0
+rishi.amaravathi123,1842,B,Tenzing and Books,1,1,0.9714724042053653,1,0.99
+rishi.amaravathi123,1862,E,Kolya and Movie Theatre,1,1,0.902793643115333,1,0.92
+rishi.amaravathi123,1872,D,Plus Minus Permutation,1,1,0.977333950798396,1,1.0
+rishi.amaravathi123,1879,C,Make it Alternating,1,1,0.962136559826585,1,0.99
+rishi.amaravathi123,1879,D,Sum of XOR Functions,1,1,0.9376717102037402,1,0.97
+rishi.amaravathi123,1882,C,Card Game,1,1,0.9057800063171686,1,0.86
+rishi.amaravathi123,1886,C,Decreasing String,1,1,0.9218222471131213,1,0.96
+rishi.amaravathi123,1891,C,Smilo and Monsters,1,1,0.8823004344287019,1,0.99
+rishi.amaravathi123,1893,B,Neutral Tonality,1,1,0.8606876327831183,1,0.96
+rishi.amaravathi123,1894,A,Secret Sport,1,1,0.9873296334701354,1,1.0
+rishi.amaravathi123,1899,B,250 Thousand Tons of TNT,1,1,0.9579924633025266,1,0.9966666666666666
+rishi.amaravathi123,1899,C,Yarik and Array,1,1,0.9712860299309368,1,1.0
+rishi.amaravathi123,1904,C,Array Game,0,1,0.9518775168650869,1,0.99
+rishi.amaravathi123,1907,E,Good Triples,1,1,0.9230676986443019,1,0.99
+rishi.amaravathi123,1912,K,Kim's Quest,1,1,0.9195252099384377,1,0.89
+rishi.amaravathi123,1913,B,Swap and Delete,1,1,0.9840033087546768,1,1.0
+rishi.amaravathi123,1914,C,Quests,1,1,0.9727078950964706,1,1.0
+rishi.amaravathi123,1914,D,Three Activities,1,1,0.9301292877412475,1,1.0
+rishi.amaravathi123,1915,F,Greetings,1,1,0.9610660921887874,0,0.37
+rishi.amaravathi123,1917,B,Erase First or Second Letter,1,1,0.9822840556067172,1,0.99
+rishi.amaravathi123,1919,C,Grouping Increases,1,1,0.9503267851026391,1,1.0
+rishi.amaravathi123,1920,C,Partitioning the Array,1,1,0.9035522655529326,1,0.99
+rishi.amaravathi123,1925,D,Good Trip,1,1,0.9009840625883162,1,0.92
+rishi.amaravathi123,1927,D,Find the Different Ones!,1,1,0.9500464981318961,1,1.0
+rishi.amaravathi123,1931,D,Divisible Pairs,1,1,0.9723220959260807,1,0.96
+rishi.amaravathi123,1931,F,Chat Screenshots,1,1,0.9610449203562691,1,0.93
+rishi.amaravathi123,1935,C,Messenger in MAC,1,1,0.7349078090767278,1,0.79
+rishi.amaravathi123,1935,D,Exam in MAC,1,1,0.8943331745310257,1,0.86
+rishi.amaravathi123,1948,D,Tandem Repeats?,1,1,0.9065438717051267,1,0.99
+rishi.amaravathi123,1967,B1,Reverse Card (Easy Version),1,1,0.9375805290837075,1,1.0
+rishi.amaravathi123,1967,B2,Reverse Card (Hard Version),1,1,0.6944601677005454,1,0.83
+rishi.amaravathi123,1970,E2,Trails (Medium),1,1,0.911666304416927,1,0.93
+rishi.amaravathi123,1973,C,"Cat, Fox and Double Maximum",1,1,0.8211256856420893,1,0.95
+rishi.amaravathi123,1974,C,Beautiful Triple Pairs,1,1,0.9779887221818406,1,1.0
+rishi.amaravathi123,1974,E,Money Buys Happiness,1,1,0.8983517430733204,1,0.91
+rishi.amaravathi123,1974,G,Money Buys Less Happiness Now,1,1,0.8341559686757221,1,0.71
+rishi.amaravathi123,1983,D,Swap Dilemma,1,1,0.8806163170526038,1,0.95
+rishi.amaravathi123,1985,G,D-Function,1,1,0.9453658933153603,1,0.99
+rishi.amaravathi123,1986,F,Non-academic Problem,1,1,0.890652968015075,1,0.86
+rishi.amaravathi123,1990,C,Mad MAD Sum,1,1,0.9103679255453815,1,0.96
+rishi.amaravathi123,1995,B2,Bouquet (Hard Version),1,1,0.9016917332039854,1,0.84
+rishi.amaravathi123,1996,E,Decode,1,1,0.9585613699677251,1,0.98
+rishi.amaravathi123,1999,G2,Ruler (hard version),1,1,0.7418057657945784,1,0.87
+rishi.amaravathi123,2001,C,Guess The Tree,1,1,0.7774818398651242,1,0.87
+rishi.amaravathi123,2006,A,Iris and Game on the Tree,1,1,0.8081329054610497,1,0.94
+rishi.amaravathi123,2007,C,Dora and C++,1,1,0.9418348981507739,1,0.99
+rishi.amaravathi123,2014,E,Rendez-vous de Marian et Robin,1,1,0.9453522016630885,1,0.93
+rishi.amaravathi123,2018,C,Tree Pruning,1,1,0.8485984940107398,1,0.96
+rishi.amaravathi123,2022,C,Gerrymandering,1,1,0.8747297185462204,1,0.9
+rishi.amaravathi123,2026,C,Action Figures,1,1,0.8374299282993012,1,0.87
+rishi.amaravathi123,2027,C,Add Zeros,1,1,0.9415066168363868,1,0.94
+rishi.amaravathi123,2028,B,Alice's Adventures in Permuting,1,1,0.9414509384880683,1,0.98
+rishi.amaravathi123,2028,C,Alice's Adventures in Cutting Cake,0,1,0.8871842927326132,1,0.97
+rishi.amaravathi123,2031,D,Penchick and Desert Rabbit,1,1,0.9150105132356181,1,0.91
+rishi.amaravathi123,2032,D,Genokraken,1,1,0.6138668794229806,1,0.73
+rishi.amaravathi123,2039,D,Shohag Loves GCD,1,1,0.820784961783251,1,0.87
+rishi.amaravathi123,2040,C,Ordered Permutations,1,1,0.9169993091473225,1,0.88
+rishi.amaravathi123,2043,C,Sums on Segments,1,1,0.8748287293176065,1,0.94
+rishi.amaravathi123,2043,D,Problem about GCD,1,1,0.8633408978180003,1,0.61
+rishi.amaravathi123,2044,F,Easy Demon Problem,1,1,0.818336406229062,1,0.82
+rishi.amaravathi123,2049,B,pspspsps,1,1,0.9994458553805823,1,0.9966666666666666
+rishi.amaravathi123,2050,F,Maximum modulo equality,1,1,0.9276498259805961,1,0.95
+rishi.amaravathi123,2053,C,Bewitching Stargazer,1,1,0.9468821485473411,1,0.98
+rishi.amaravathi123,2059,C,Customer Service,1,1,0.9986684619695381,1,0.97
+rishi.amaravathi123,2060,E,Graph Composition,1,1,0.9600855808706082,1,1.0
+rishi.amaravathi123,2061,C,Kevin and Puzzle,1,1,0.95349733263963,1,0.97
+rishi.amaravathi123,2063,C,Remove Exactly Two,1,1,0.8980267418435111,1,0.51
+rishi.amaravathi123,2067,C,Devyatkino,1,1,0.9319950657786059,1,0.98
+rishi.amaravathi123,2069,B,Set of Strangers,1,1,0.9803468778264038,1,0.99
+rishi.amaravathi123,2069,C,Beautiful Sequence,1,1,0.9468220561396484,1,0.99
+rishi.amaravathi123,2071,C,Trapmigiano Reggiano,1,1,0.8595459292153989,1,0.88
+rishi.amaravathi123,2072,E,Do You Love Your Hero and His Two-Hit Multi-Target Attacks?,1,1,0.9137470190326852,1,0.96
+rishi.amaravathi123,2072,F,"Goodbye, Banker Life",1,1,0.9142957442540245,1,0.86
+rishi.amaravathi123,2074,E,Empty Triangle,1,1,0.9280078188967407,1,0.89
+rishi.amaravathi123,2075,B,Array Recoloring,1,1,0.9359660215877862,1,0.9722222222222223
+rishi.amaravathi123,2075,C,Two Colors,1,1,0.9560403700134226,1,0.97
+rishi.amaravathi123,2082,A,Binary Matrix,1,1,0.9794150853055642,1,1.0
+rishi.amaravathi123,2084,D,Arcology On Permafrost,0,1,0.8083189740753008,1,0.76
+rishi.amaravathi123,2085,C,Serval and The Formula,1,1,0.859942631701858,1,0.94
+rishi.amaravathi123,2093,E,Min Max MEX,1,1,0.8791553399106505,1,0.75
+rishi.amaravathi123,2094,F,Trulimero Trulicina,1,1,0.9168689674872047,1,0.8643333333333334
+rishi.amaravathi123,2107,C,Maximum Subarray Sum,1,1,0.8873132960522642,1,0.96
+rishi.amaravathi123,2108,B,SUMdamental Decomposition,1,1,0.9209983474518963,1,0.97
+rishi.amaravathi123,2108,C,Neo's Escape,1,1,0.8999042950011447,1,0.89
+rishi.amaravathi123,2109,C1,Hacking Numbers (Easy Version),1,1,0.8115071122591394,1,0.96
+rishi.amaravathi123,2109,C2,Hacking Numbers (Medium Version),1,1,0.7375523788637623,1,0.6116666666666667
+rishi.amaravathi123,2110,C,Racing,1,1,0.9202771754400905,1,1.0
+rishi.amaravathi123,2112,C,Coloring Game,1,1,0.929099484672677,1,0.96
+rishi.amaravathi123,2113,A,Shashliks,1,1,0.9863682131308493,1,1.0
+rishi.amaravathi123,2113,B,Good Start,1,1,0.9676952651900418,1,1.0
+rishi.amaravathi123,2113,C,Smilo and Minecraft,1,1,0.8064045015684638,1,0.93
+rishi.amaravathi123,2115,A,Gellyfish and Flaming Peony,1,1,0.90942384722293,1,1.0
+rishi.amaravathi123,2117,E,Lost Soul,1,1,0.8836149920782043,1,0.96
+rishi.amaravathi123,2117,F,Wildflower,1,1,0.9283131925324003,1,0.8
+rishi.amaravathi123,2121,F,Yamakasi,1,1,0.8385309501974281,1,0.88
+rishi.amaravathi123,2129,A,Double Perspective,1,1,0.9448768569798357,1,0.96
+rishi.amaravathi123,2129,B,Stay or Mirror,1,1,0.8942327598125168,1,0.96
+rishi.amaravathi123,2131,E,Adjacent XOR,1,1,0.9240864471240542,1,0.95
+rishi.amaravathi123,2132,D,From 1 to Infinity,1,1,0.8995104708576066,1,0.96
+rishi.amaravathi123,2138,B,Antiamuny Wants to Learn Swap,1,1,0.8809193859568997,1,0.79
+rishi.amaravathi123,2139,A,Maple and Multiplication,1,1,0.9863682131308493,1,1.0
+rishi.amaravathi123,2139,B,Cake Collection,1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2140,A,Shift Sort,1,1,0.9851280849081647,1,1.0
+rishi.amaravathi123,2140,B,Another Divisibility Problem,0,1,0.9788877943927886,1,0.9766666666666667
+rishi.amaravathi123,2140,C,Ultimate Value,1,1,0.9233062483578006,1,0.95
+rishi.amaravathi123,2145,A,Candies for Nephews,1,1,0.9910591681086754,1,1.0
+rishi.amaravathi123,2146,D1,Max Sum OR (Easy Version),1,1,0.8599536321849289,1,0.98
+rishi.amaravathi123,2147,C,Rabbits,1,1,0.8653905515232029,1,0.97
+rishi.amaravathi123,2149,E,Hidden Knowledge of the Ancients,1,1,0.9668137746317267,1,0.98
+rishi.amaravathi123,2151,C,Incremental Stay,1,1,0.9327515768616179,1,0.99
+rishi.amaravathi123,2152,B,Catching the Krug,1,1,0.9581984716820292,1,1.0
+rishi.amaravathi123,2152,C,Triple Removal,1,1,0.9577093751567792,1,0.99
+rishi.amaravathi123,2153,A,Circle of Apple Trees,1,1,0.9851280849081647,1,1.0
+rishi.amaravathi123,2153,B,Bitwise Reversion,1,1,0.984948451760945,1,0.94
+rishi.amaravathi123,2153,C,Symmetrical Polygons,1,1,0.9393392566539129,1,0.96
+rishi.amaravathi123,2154,C1,No Cost Too Great (Easy Version),1,1,0.913605004868919,1,0.98
+rishi.amaravathi123,2155,C,The Ancient Wizards' Capes,0,1,0.8571130058307068,1,0.98
+rishi.amaravathi123,2156,B,Strange Machine,0,1,0.9492656453265064,1,0.95
+rishi.amaravathi123,2157,D,Billion Players Game,1,1,0.8718946210399936,1,0.8
+rishi.amaravathi123,2158,A,Suspension,1,1,0.9804946534124728,1,1.0
+rishi.amaravathi123,2162,D,Beautiful Permutation,1,1,0.8852666610725308,1,1.0
+rishi.amaravathi123,2162,E,Beautiful Palindromes,1,1,0.9980791996833166,1,0.9
+rishi.amaravathi123,2163,B,Siga ta Kymata,1,1,0.82597269373785,1,0.89
+rishi.amaravathi123,2163,C,Monopati,1,1,0.9547736242430078,1,0.98
+rishi.amaravathi123,2164,C,Dungeon,1,1,0.919958029208935,1,0.985
+rishi.amaravathi123,2166,A,Same Difference,1,1,0.9792380836190708,1,0.9566666666666667
+rishi.amaravathi123,2166,B,Tab Closing,1,1,0.9887057080147712,1,1.0
+rishi.amaravathi123,2167,E,khba Loves to Sleep!,1,1,0.9467163690285217,1,0.85
+rishi.amaravathi123,2167,F,"Tree, TREE!!!",1,1,0.9353567156045427,1,0.95
+rishi.amaravathi123,2167,G,Mukhammadali and the Smooth Array,1,1,0.9481308137790566,1,0.98
+rishi.amaravathi123,2169,A,Alice and Bob,1,1,0.9771347325679882,1,0.84
+rishi.amaravathi123,2169,B,Drifting Away,1,1,0.9638379450032296,1,1.0
+rishi.amaravathi123,2169,C,Range Operation,1,1,0.9570622110681377,1,1.0
+rishi.amaravathi123,2169,D1,Removal of a Sequence (Easy Version),1,1,0.9063816514877528,1,0.96
+rishi.amaravathi123,2170,A,Maximum Neighborhood,0,1,0.9756200608482876,1,1.0
+rishi.amaravathi123,2170,C,Quotient and Remainder,1,1,0.9470549990480853,1,1.0
+rishi.amaravathi123,2171,F,Rae Taylor and Trees (hard version),1,1,0.8173537377257561,1,0.87
+rishi.amaravathi123,2172,F,Cluster Computing System,1,1,0.9218737670274946,1,0.95
+rishi.amaravathi123,2173,A,Sleeping Through Classes,0,1,0.9818550576716574,1,1.0
+rishi.amaravathi123,2173,C,Kanade's Perfect Multiples,1,1,0.8657249361837821,1,0.98
+rishi.amaravathi123,2175,A,Little Fairy's Painting,1,1,0.9880803067067229,1,0.9872810245310245
+rishi.amaravathi123,2175,B,XOR Array,1,1,0.9594434888491227,1,0.99
+rishi.amaravathi123,2176,B,Optimal Shifts,1,1,0.9745976183982872,1,0.99
+rishi.amaravathi123,2176,C,Odd Process,1,1,0.9531609006646203,0,0.43
+rishi.amaravathi123,2178,A,Yes or Yes,1,1,0.9847050557960477,1,1.0
+rishi.amaravathi123,2178,B,Impost or Sus,1,1,0.9728671971749803,1,0.98
+rishi.amaravathi123,2178,C,First or Second,1,1,0.9494633989766832,1,1.0
+rishi.amaravathi123,2179,A,Blackslex and Password,1,1,0.9904942915068615,1,1.0
+rishi.amaravathi123,2179,B,Blackslex and Showering,0,1,0.9797150891977289,1,1.0
+rishi.amaravathi123,2179,C,Blackslex and Number Theory,1,1,0.9695212032847834,1,0.9750238095238095
+rishi.amaravathi123,2179,D,Blackslex and Penguin Civilization,1,1,0.9365286491049326,1,0.93
+rishi.amaravathi123,2180,A,Carnival Wheel,1,1,0.9832214302937997,1,1.0
+rishi.amaravathi123,2180,B,Ashmal,1,1,0.9847050557960477,1,1.0
+rishi.amaravathi123,2180,C,XOR-factorization,0,1,0.6974950504226362,0,0.16
+rishi.amaravathi123,2181,B,Battle of Arrays,1,1,0.9384388714547318,1,0.92
+rishi.amaravathi123,2181,F,Fragmented Nim,1,1,0.9186379399201201,1,0.9541666666666666
+rishi.amaravathi123,2182,A,New Year String,1,1,0.9724806562018562,1,1.0
+rishi.amaravathi123,2182,B,New Year Cake,1,1,0.9871567271500733,1,1.0
+rishi.amaravathi123,2182,C,Production of Snowmen,1,1,0.9730531302946592,1,1.0
+rishi.amaravathi123,2182,D,Christmas Tree Decoration,1,1,0.9296942976918147,1,0.98
+rishi.amaravathi123,2183,A,Binary Array Game,1,1,0.9867752697096958,1,1.0
+rishi.amaravathi123,2183,C,War Strategy,1,1,0.9217945029644706,1,0.95
+rishi.amaravathi123,2183,D1,Tree Coloring (Easy Version),1,1,0.8980743149327396,1,1.0
+rishi.amaravathi123,2184,A,Social Experiment,1,1,0.9910591681086754,1,1.0
+rishi.amaravathi123,2184,B,Hourglass,1,1,0.9820139061420413,1,0.9777380952380952
+rishi.amaravathi123,2184,C,Huge Pile,1,1,0.9816943506802635,1,1.0
+rishi.amaravathi123,2184,D,Unfair Game,1,1,0.9529576910581626,1,0.99
+rishi.amaravathi123,2185,A,Perfect Root,1,1,0.987180542260381,1,0.98
+rishi.amaravathi123,2185,B,Prefix Max,1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2185,C,Shifted MEX,1,1,0.9844522427777926,1,0.9858333333333335
+rishi.amaravathi123,2185,D,OutOfMemoryError,0,1,0.9842559881367234,1,0.99
+rishi.amaravathi123,2185,E,The Robotic Rush,1,1,0.8981109212327242,1,0.9
+rishi.amaravathi123,2185,F,BattleCows,1,1,0.9263439739615277,1,0.97
+rishi.amaravathi123,2187,A,Restricted Sorting,1,1,0.9531609006646203,0,0.43
+rishi.amaravathi123,2188,A,Divisible Permutation,1,1,0.9864659121301144,1,1.0
+rishi.amaravathi123,2188,B,Seats,1,1,0.9771248028713723,1,1.0
+rishi.amaravathi123,2189,A,Table with Numbers,1,1,0.9818550576716574,1,1.0
+rishi.amaravathi123,2190,A,Sorting Game,1,1,0.9293922752352167,1,1.0
+rishi.amaravathi123,2190,B1,Sub-RBS (Easy Version),1,1,0.9363996253260994,1,1.0
+rishi.amaravathi123,2191,A,Array Coloring,1,1,0.9864659121301144,1,1.0
+rishi.amaravathi123,2191,B,MEX Reordering,1,1,0.9777620889848538,1,0.92
+rishi.amaravathi123,2192,A,String Rotation Game,1,1,0.986348692727806,1,1.0
+rishi.amaravathi123,2192,B,Flipping Binary String,1,1,0.9771343985926685,1,0.9833333333333333
+rishi.amaravathi123,2192,C,All-in-one Gun,1,1,0.9438894560235594,1,1.0
+rishi.amaravathi123,2193,A,DBMB and the Array,1,1,0.9878353305145111,1,1.0
+rishi.amaravathi123,2193,B,Reverse a Permutation,1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2193,C,Replace and Sum,1,1,0.9821754416054654,1,0.86
+rishi.amaravathi123,2193,D,Monster Game,1,1,0.9770082511695599,1,1.0
+rishi.amaravathi123,2193,F,Pizza Delivery,1,1,0.9024383393354956,1,0.94
+rishi.amaravathi123,2194,A,Lawn Mower,1,1,0.9863682131308493,1,1.0
+rishi.amaravathi123,2194,B,Offshores,1,1,0.9727196885614545,1,1.0
+rishi.amaravathi123,2194,C,Secret message,1,1,0.9419287543334015,1,0.94
+rishi.amaravathi123,2194,D,Table Cut,1,1,0.8504868100598579,1,0.9566666666666666
+rishi.amaravathi123,2195,A,Sieve of Erato67henes,1,1,0.9883054494142178,1,1.0
+rishi.amaravathi123,2195,B,Heapify 1,1,1,0.9844522427777926,1,0.9858333333333335
+rishi.amaravathi123,2195,C,Dice Roll Sequence,0,1,0.9678556880971153,1,0.9783333333333333
+rishi.amaravathi123,2195,E,Idiot First Search,1,1,0.9454796603535733,1,0.97
+rishi.amaravathi123,2196,B,Another Problem about Beautiful Pairs,1,1,0.9324532596022794,1,0.97
+rishi.amaravathi123,2197,A,Friendly Numbers,0,1,0.9999909068969216,1,1.0
+rishi.amaravathi123,2197,B,Array and Permutation,1,1,0.9996877925598595,1,1.0
+rishi.amaravathi123,2200,D,Portal,1,1,0.9531609006646203,0,0.43
+rishi.amaravathi123,2200,E,Divisive Battle,1,1,0.8825915789580597,1,0.96
+rishi.amaravathi123,2202,A,Parkour Design,1,1,0.9910591681086754,1,1.0
+rishi.amaravathi123,2202,B,ABAB Construction,1,1,0.9494633989766832,1,1.0
+rishi.amaravathi123,2203,A,Towers of Boxes,1,1,0.9910591681086754,1,1.0
+rishi.amaravathi123,2203,B,Beautiful Numbers,1,1,0.9769198362584547,1,0.99
+rishi.amaravathi123,2203,C,Test Generator,0,1,0.9092941870779888,1,0.89
+rishi.amaravathi123,2203,D,Divisibility Game,0,1,0.7647633289497386,1,0.89
+rishi.amaravathi123,2204,A,Passing the Ball,1,1,0.9837999246291584,1,1.0
+rishi.amaravathi123,2204,B,Right Maximum,1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2204,C,Spring,1,1,0.9813809626251042,1,0.995
+rishi.amaravathi123,2204,D,Alternating Path,0,1,0.9997206291479441,1,1.0
+rishi.amaravathi123,2205,C,Simons and Posting Blogs,1,1,0.9269647089082104,1,0.99
+rishi.amaravathi123,2206,H,Reflect Sort,1,1,0.8830291923847404,1,0.87
+rishi.amaravathi123,2206,J,Worldwide Playlist,1,1,0.9298070047418334,1,0.9
+rishi.amaravathi123,2206,K,Time Display Stickers,1,1,0.9606167138871783,1,0.99
+rishi.amaravathi123,2207,A,1-1,1,1,0.9847050557960477,1,1.0
+rishi.amaravathi123,2207,B,One Night At Freddy's,1,1,0.876976637623717,1,0.9366666666666665
+rishi.amaravathi123,2207,C,Where's My Water?,1,1,0.9500167769390802,1,0.96
+rishi.amaravathi123,2208,A,Bingo Candies,1,1,0.987180542260381,1,0.98
+rishi.amaravathi123,2208,B,Cyclists,1,1,0.9341674890064133,1,0.95
+rishi.amaravathi123,2208,C,Stamina and Tasks,1,1,0.9520165540407601,1,1.0
+rishi.amaravathi123,2209,A,Flip Flops,1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2209,B,Array,1,1,0.9818471397877735,1,0.99
+rishi.amaravathi123,2209,C,Find the Zero,1,1,0.8762870572050976,1,0.98
+rishi.amaravathi123,2210,C1,A Simple GCD Problem (Easy Version),1,1,0.9530771776015465,1,0.98
+rishi.amaravathi123,2211,C1,Equal Multisets (Easy Version),1,1,0.929099484672677,1,0.96
+rishi.amaravathi123,2211,C2,Equal Multisets (Hard Version),0,1,0.8498531220879468,0,0.5
+rishi.amaravathi123,2215,A,Interval Mod,1,1,0.8428097199344332,1,0.82
+rishi.amaravathi123,2216,B,THU Packing Puzzle,1,1,0.9546278080313988,1,0.89
+rishi.amaravathi123,2217,A,The Equalizer,1,1,0.9910591681086754,1,1.0
+rishi.amaravathi123,2217,B,Flip the Bit (Easy Version),1,1,0.9712224272184515,1,0.99
+rishi.amaravathi123,2217,C,Grid Covering,1,1,0.8852350605762318,1,1.0
+rishi.amaravathi123,2218,A,The 67th Integer Problem,1,1,0.978554421154035,1,1.0
+rishi.amaravathi123,2218,B,The 67th 6-7 Integer Problem,1,1,0.9863682131308493,1,1.0
+rishi.amaravathi123,2218,C,The 67th Permutation Problem,1,1,0.9804946534124728,1,1.0
+rishi.amaravathi123,2218,D,The 67th OEIS Problem,1,1,0.9496910052657362,1,0.9752777777777777
+rishi.amaravathi123,2218,E,The 67th XOR Problem,1,1,0.9557892526357032,1,1.0
+rishi.amaravathi123,2218,F,The 67th Tree Problem,1,1,0.8876855857606307,1,1.0
+rishi.amaravathi123,2220,A,Blocked,1,1,0.9851280849081647,1,1.0
+rishi.amaravathi123,2220,B,OIE Excursion,1,1,0.9638224547042771,1,1.0
+rishi.amaravathi123,2222,A,A Wonderful Contest,1,1,0.9863908843833904,1,1.0
+rishi.amaravathi123,2222,B,Artistic Balance Tree,1,1,0.9702625092965562,1,1.0
+rishi.amaravathi123,2222,C,Median Partition,1,1,0.949891345760703,1,0.96
+rishi.amaravathi123,2222,D,Permutation Construction,1,1,0.8956434227136782,1,0.95
+rishi.amaravathi123,2224,A,Zhily and Array Operating,1,1,0.9794150853055642,1,1.0
+rishi.amaravathi123,2224,B,Zhily and Mex and Max,1,1,0.949780451822938,1,0.95
+rishi.amaravathi123,2225,C,Red-Black Pairs,1,1,0.9678556880971153,1,0.9783333333333333
+rishi.amaravathi123,2225,D,Exceptional Segments,0,1,0.9369741313540516,1,0.96
+rishi.amaravathi123,2226,A,Disturbing Distribution,1,1,0.9863682131308493,1,1.0
+rishi.amaravathi123,2226,B,Everything Everywhere,1,1,0.9775619236485261,1,1.0
+rishi.amaravathi123,2226,C,Mental Monumental (Easy Version),1,1,0.938290052240578,1,0.86
+rishi.amaravathi123,2227,A,Koshary,1,1,0.9887106687370616,1,1.0
+rishi.amaravathi123,2227,B,Party Monster,1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2227,C,Snowfall,1,1,0.987180542260381,1,0.98
+rishi.amaravathi123,2227,D,Palindromex,1,1,0.9215616889112092,1,0.99
+rishi.amaravathi123,2227,E,It All Went Sideways,1,1,0.935392256292617,1,0.99
+rishi.amaravathi123,2227,F,It Just Keeps Going Sideways,1,1,0.882825596411148,1,0.95
+rishi.amaravathi123,2228,B,Remilia Plays Soku,1,1,0.9667090733359386,1,1.0
+rishi.amaravathi123,2228,C1,Cirno and Number (Easy Version),0,1,0.8368788785266916,0,0.33
+rishi.amaravathi123,2228,C2,Cirno and Number (Hard Version),0,1,0.8818343792721723,1,0.79
+rishi.amaravathi123,2229,A,Slimes on a Line,1,1,0.9814845362702548,1,1.0
+rishi.amaravathi123,2229,B,Absolute Cinema,1,1,0.9863682131308493,1,1.0
+rishi.amaravathi123,2229,C1,We Be Flipping (Easy Version),1,1,0.9740767711702775,1,1.0
+rishi.amaravathi123,2229,C2,We Be Flipping (Hard Version),1,1,0.911529246011273,1,1.0
+rishi.amaravathi123,2230,B,Digit String,1,1,0.9727196885614545,1,1.0
+rishi.amaravathi123,2230,C,Arrange the Numbers in a Circle,1,1,0.9492160018152761,1,0.98
+rishi.amaravathi123,2230,D,Good Schedule,1,1,0.8795917077458278,1,0.97
+rishi.amaravathi123,2231,A,Construct an Array,1,1,0.9864659121301144,1,1.0
+rishi.amaravathi123,2231,B,Another Sorting Problem,1,1,0.972900807806154,1,1.0
+rishi.amaravathi123,2232,A,Convergence,1,1,0.9851280849081647,1,1.0
+rishi.amaravathi123,2232,B,Cake Leveling,1,1,0.9773983344966012,1,0.99
+rishi.amaravathi123,2232,C1,Seating Arrangement (Easy Version),1,1,0.9410571854870527,1,1.0
+rishi.amaravathi123,2232,C2,Seating Arrangement (Hard Version),1,1,0.9029933831741854,1,0.89
+rishi.amaravathi123,2232,D,Magical Tiered Cake,1,1,0.7713209804756247,1,0.75
+rishi.amaravathi123,2233,A,AI Project Development,1,1,0.9878353305145111,1,1.0
+rishi.amaravathi123,2233,B,Different Distances,1,1,0.9829242192691704,1,1.0
+rishi.amaravathi123,2233,C,Cost of a Bracket Sequence,1,1,0.9157182257234059,1,0.91
+rishi.amaravathi123,2234,A,"Euclid, Sequence and Two Numbers",1,1,0.9879135729338687,1,1.0
+rishi.amaravathi123,2234,B,"Palindrome, Twelve and Two Terms",1,1,0.9825827487677441,1,0.99
+rishi.amaravathi123,2234,C,"Vessels, Heights and Two Versions (Easy Version)",1,1,0.9757403916231414,1,1.0
+rishi.amaravathi123,2234,D,"XOR, Expression and Two Binary Numbers",1,1,0.9314631337764036,1,0.99
+rishi.amaravathi123,2236,A,Games on the Train,1,1,0.9863682131308493,1,1.0
+rishi.amaravathi123,2236,B,Tatar TV Show,1,1,0.9855112974812348,1,1.0
+rishi.amaravathi123,2236,C,Omsk Programmers,1,1,0.9706412786638428,1,0.98
+rishi.amaravathi123,2236,D,Brand New Tatar TV Show,1,1,0.9191208143508005,1,0.99
+rishi.amaravathi123,2236,E,Friendly Gifts,1,1,0.8912840099767694,1,0.95
+rishi.amaravathi123,2236,F1,Elections in Saransk (easy version),1,1,0.9052938122432849,1,0.95
+rishi.amaravathi123,2237,A,Destroying Towers,1,1,0.9997156152161516,1,1.0
+rishi.amaravathi123,2237,B,Annoying the Ghost,1,1,0.9690335766799903,1,1.0
+rishi.amaravathi123,2237,C,Duck Surplus,1,1,0.9699928434861164,1,1.0
+rishi.amaravathi123,2237,D,Fullmetal Bitchemist,1,1,0.8838082046454732,1,0.95
+rishi.amaravathi123,2238,A,Another Puzzle from Papyrus,1,1,0.9859123465009731,1,1.0
+rishi.amaravathi123,2238,B,Crimson Triples,1,1,0.9834902265442191,1,1.0
+rishi.amaravathi123,2238,C,Village Guilds,1,1,0.9564435878953446,1,1.0
+rishi.amaravathi123,2238,D,Storming Arasaka,1,1,0.9135699264479051,1,1.0
+rishi.amaravathi123,2240,A,Another Popcount Problem,1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2240,B,AI Finds Nothing Here,1,1,0.9866450357190216,1,0.9919047619047618
+rishi.amaravathi123,2241,A,Divide and Conquer,1,1,0.9821956659659077,1,1.0
+rishi.amaravathi123,2241,B,Good times Good times,1,1,0.9808358057741005,1,0.9933333333333333
+rishi.amaravathi123,2241,C,RemovevomeR,1,1,0.9771248028713723,1,1.0
+rishi.amaravathi123,2241,D,An Alternative Way,1,1,0.9695226198677654,1,1.0
+rishi.amaravathi123,2241,E,Fair and Square,1,1,0.9226135445095488,1,0.54
+rishi.amaravathi123,2241,F,A Bit Odd,1,1,0.8880543640246152,1,0.96
+rishi.amaravathi123,2242,A,Bigrams,1,1,0.9896255781342539,1,1.0
+rishi.amaravathi123,2242,B,Predominant Frequency Division,1,1,0.9787217571756109,1,0.97
+rishi.amaravathi123,2242,C,Unstable Elements,1,1,0.9631672464925018,1,0.9566666666666666
+rishi.amaravathi123,2242,D,Two Digit Strings,1,1,0.9301698910222514,1,0.95
+rishi.amaravathi123,2244,A,Iskander and Drawings,1,1,0.9761150566176908,1,1.0
+rishi.amaravathi123,2244,B,Nikita and Books,1,1,0.9859123465009731,1,1.0
+rishi.amaravathi123,2244,C,Stepan and Permutation,1,1,0.9688025257153273,1,0.9877777777777778
+rishi.amaravathi123,2244,D,Yaroslav and Productivity,1,1,0.9301008230371632,1,0.91
+rishi.amaravathi123,2244,E,Masha and the Garland,1,1,0.9196498344906097,1,0.99
+rishi.amaravathi123,2244,F,Anya Loves Trees!,1,1,0.8759371060134796,1,0.99
+rishi.amaravathi123,2245,A,Who Watches the Watchpig?,1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2245,B,Delete and Concatenate,1,1,0.9712100056348707,1,1.0
+rishi.amaravathi123,2245,C,MEXOR,1,1,0.9469527083846268,1,1.0
+rishi.amaravathi123,2245,D1,Construct an Array (Easy Version),0,1,0.9282031425173879,1,0.74
+rishi.amaravathi123,2246,A,farmpiggie and Subset Sum,1,1,0.9864659121301144,1,1.0
+rishi.amaravathi123,2246,B,ezraft and Array,1,1,0.977721311768704,1,1.0
+rishi.amaravathi123,2246,C,0mar and Alternating Sums,1,1,0.9701311693433076,1,0.96
+rishi.amaravathi123,2247,A,Zero Sum,1,1,0.9802368115006248,1,1.0
+rishi.amaravathi123,2247,B,Yet Another Constructive,1,1,0.9829242192691704,1,1.0
+rishi.amaravathi123,2247,C,Inversion of a Subsequence,1,1,0.9727078950964706,1,1.0
+rishi.amaravathi123,2247,D1,XOR Sorting (Easy Version),1,1,0.9261352149210491,0,0.44
+rishi.amaravathi123,2248,A,"You Delete, I Delete",1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2248,B,Merge to Match,1,1,0.9763672294152135,1,0.99
+rishi.amaravathi123,2248,C,Maximize the Score,1,1,0.9494420742163271,1,0.99
+rishi.amaravathi123,2248,D,Good Pair Queries,1,1,0.9242182346035935,1,0.97
+rishi.amaravathi123,2249,B,Permutation Cuts,0,1,0.934044394969264,1,0.9
+rishi.amaravathi123,2250,A,Threshold Movement,1,1,0.9846531348464739,1,1.0
+rishi.amaravathi123,2250,B,String Construction,1,1,0.9784759344580205,1,1.0
+rishi.amaravathi123,2252,A,Boss Fight,1,1,0.9888078284984261,1,0.99
+rishi.amaravathi123,2252,B,Always Changing,1,1,0.96764150290812,1,1.0
+rishi.amaravathi123,2252,C,Risky Tower,1,1,0.919958029208935,1,0.985
+rishi.amaravathi123,2252,D,Array Replacement,1,1,0.8878414859980222,1,0.94
+rishi.amaravathi123,2253,A,The Best Card,1,1,0.9821956659659077,1,1.0
+rishi.amaravathi123,2253,B,Hypercarp and the Control Panel,1,1,0.9820999746582791,1,0.98
+rishi.amaravathi123,2253,C,Sum of Distinct Values in a Matrix,1,1,0.9344633255254122,1,1.0
+rishi.amaravathi123,2254,A,Riptide,1,1,0.9876809798856365,1,0.9981818181818182
+rishi.amaravathi123,2254,B,Evanescent,1,1,0.9857420694029654,1,0.9375000000000001
+rishi.amaravathi123,2254,C1,Marenol (easy version),1,1,0.9771248028713723,1,1.0
+rishi.amaravathi123,2254,C2,Marenol (hard version),1,1,0.9626411817994943,1,1.0
+rishi.amaravathi123,2254,D,Silhouette,1,1,0.9581254455670781,1,0.99
+rishi.amaravathi123,2254,E,Chronostasis,1,1,0.9275904881114285,1,0.89
+rishi.amaravathi123,2254,F,Whiplash,1,1,0.8413726491165557,1,0.67
+rishi.amaravathi123,2256,A,Three Numbers on the Blackboard,1,1,0.9907587040459084,1,1.0
+rishi.amaravathi123,2256,B,Domino Tiles,0,1,0.9820217526179718,1,1.0
+rishi.amaravathi123,2257,A,Creating Abbreviations,1,1,0.986348692727806,1,1.0
+rishi.amaravathi123,2257,B,Gigantomachy,1,1,0.9910591681086754,1,1.0
+rishi.amaravathi123,2257,C,Spying on the Beaver,1,1,0.9738399053228048,1,1.0
+rishi.amaravathi123,2257,D,Bermuda Rectangle,1,1,0.8957227276260283,1,0.95
+rishi.amaravathi123,2258,A,Odd Eraser,1,1,0.9910591681086754,1,1.0
+rishi.amaravathi123,2258,B1,Carrot Chopdown (Easy Version),1,1,0.9785450944483122,1,0.99
+rishi.amaravathi123,2259,A,Moo Language School,1,1,0.9825682781922427,1,1.0
+rishi.amaravathi123,2259,B,Minus Two,1,1,0.9883054494142178,1,1.0
+rishi.amaravathi123,2259,C,101,1,1,0.9674001442483664,1,1.0
+rishi.amaravathi123,2259,D,MEX Multiset,1,1,0.9487393966498032,1,1.0
+rishi.amaravathi123,2259,E,Treasure Map Destruction (Constructive Version),1,1,0.9069666811783981,1,1.0
+rishi.amaravathi123,2259,F,Binary Bubble Sort Inversions,1,1,0.9381213166587704,1,0.9
+rishi.amaravathi123,2259,G,Index Removal,1,1,0.8896880928493411,1,0.78
+rishi.amaravathi123,2260,C,"Maximize XOR, Minimize Operations",1,1,0.9526137191124949,1,0.99
+rishi.amaravathi123,2260,D,Signs of Prefix Sums,1,1,0.8585959549638281,0,0.38
+rishi.amaravathi123,2261,A,"Hey, It's Me, Souvlakity",1,1,0.9874737724877077,1,1.0
+rishi.amaravathi123,2261,B,What's the Capital of France?,1,1,0.9714724042053653,1,0.99
+rishi.amaravathi123,2261,C,I Know About a Million Things,1,1,0.9800667717863261,1,0.99
+rishi.amaravathi123,2261,D1,"Come Be My Friend, Don't Be So Scared (Easy Version)",1,1,0.9391827644335955,1,1.0
+rishi.amaravathi123,2264,C,Madamant's Skating Dynasty,1,1,0.9723724762111011,1,1.0
+rishi.amaravathi123,2266,A,Good Contest,1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2266,B,Three Piles,1,1,0.9809378625260392,1,1.0
+rishi.amaravathi123,2266,C,"AND, OR, Sort!",1,1,0.9757011459622267,1,0.99
+rishi.amaravathi123,2266,D,Falling Concrete,1,1,0.9588647898575661,1,1.0
+rishi.amaravathi123,2266,E,Prime Destruction,1,1,0.9305880761325703,1,0.98
+rishi.amaravathi123,2266,G,Modular Tree,1,1,0.6359824113507719,1,0.61
+rishi.amaravathi123,2267,A,Turn Into a Palindrome,1,1,0.9847050557960477,1,1.0
+rishi.amaravathi123,2267,B,Fashionable Array,1,1,0.9810048763450777,1,0.99
+rishi.amaravathi123,2267,C,GCD Treasury,1,1,0.955475233519989,1,0.96
+rishi.amaravathi123,2267,D,Backrooms Hill,1,1,0.9180004920773642,1,1.0
+rishi.amaravathi123,2267,F1,XOR Transformations (Easy Version),1,1,0.8702405668633894,1,0.96
+rishi.amaravathi123,2269,A,SauSaGe Bank,1,1,0.9863682131308493,1,1.0
+rishi.amaravathi123,2269,B,KiaKio and Squared Numbers,1,1,0.9742770963402284,1,1.0
+rishi.amaravathi123,2271,A,Robot Odd Moves,1,1,0.987180542260381,1,0.98
+rishi.amaravathi123,2271,B,MEX Game,1,1,0.9789640296763712,1,0.94
+rishi.amaravathi123,2271,C,XOR Problem,1,1,0.9262438321187872,1,0.93
+rishi.amaravathi123,2272,A,Maximize One MEX,1,1,0.9721108370156687,1,1.0
+rishi.amaravathi123,2272,B,Frogs Jump,1,1,0.9674001442483664,1,1.0
+rishi.amaravathi123,2272,C,Yet Another Black Cell Problem,1,1,0.9080278821808648,1,0.99
+rishi.amaravathi123,2272,D,Connecting the Conflicts,0,1,0.8848598398355676,1,0.65
+rishi.amaravathi123,2275,A,In Search of Convenience,1,1,0.9946021285307517,1,0.9937095959595958
+rishi.amaravathi123,2275,B,Did Not Go to Print,1,1,0.990735003816717,1,0.9931818181818182
+rishi.amaravathi123,2275,C,Unrequited Love,1,1,0.9840865247615268,1,0.89
+rishi.amaravathi123,2275,D,Precision Alignment,1,1,0.9021147950905303,1,0.9225
+rishi.amaravathi123,2275,F,Tea Blend,1,1,0.9346950574916716,1,0.84
+rishi.amaravathi123,2277,A,Subset Selecting,1,1,0.9856089592588554,1,1.0
+rishi.amaravathi123,2277,B,Sequence Decreasing,1,1,0.9740767711702775,1,1.0
+rishi.amaravathi123,2277,C,Edge Addeleting,1,1,0.9531293232844228,1,0.99
+rishi.amaravathi123,2278,A,Fraction and Six,1,1,0.9869054913005432,1,1.0
+rishi.amaravathi123,2278,B,Stakes and Shapes,1,1,0.9794150853055642,1,1.0
+rishi.amaravathi123,2278,C,Math and Physics,1,1,0.9771248028713723,1,1.0
+rishi.amaravathi123,2278,D,Lock and Unlock,1,1,0.9638224547042771,1,1.0
+rishi.amaravathi123,2278,E,Swap and Negate,1,1,0.9202771754400905,1,1.0
+rishi.amaravathi123,2283,A,Numbers on the Board,1,1,0.9878477606937827,1,1.0
+rishi.amaravathi123,2283,B,Rhythmic String,1,1,0.9832214302937997,1,1.0
+rishi.amaravathi123,2283,C,Big XOR,1,1,0.9553464456206107,1,1.0

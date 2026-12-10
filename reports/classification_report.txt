@@ -1,0 +1,32 @@
+Logistic Regression
+===================
+                            precision    recall  f1-score   support
+
+No accepted submission (0)       1.00      0.03      0.05        80
+   Accepted submission (1)       0.91      1.00      0.95       826
+
+                  accuracy                           0.91       906
+                 macro avg       0.96      0.51      0.50       906
+              weighted avg       0.92      0.91      0.87       906
+
+Manual one-vs-rest counts and metrics:
+Class 0: {'TP': 2, 'TN': 826, 'FP': 0, 'FN': 78, 'precision': 1.0, 'recall': 0.025, 'f1_score': 0.04878048780487806}
+Class 1: {'TP': 826, 'TN': 2, 'FP': 78, 'FN': 0, 'precision': 0.9137168141592921, 'recall': 1.0, 'f1_score': 0.9549132947976879}
+Manual accuracy: 0.913907
+
+Random Forest
+=============
+                            precision    recall  f1-score   support
+
+No accepted submission (0)       0.27      0.05      0.08        80
+   Accepted submission (1)       0.91      0.99      0.95       826
+
+                  accuracy                           0.90       906
+                 macro avg       0.59      0.52      0.52       906
+              weighted avg       0.86      0.90      0.87       906
+
+Manual one-vs-rest counts and metrics:
+Class 0: {'TP': 4, 'TN': 815, 'FP': 11, 'FN': 76, 'precision': 0.26666666666666666, 'recall': 0.05, 'f1_score': 0.08421052631578949}
+Class 1: {'TP': 815, 'TN': 4, 'FP': 76, 'FN': 11, 'precision': 0.9147025813692481, 'recall': 0.986682808716707, 'f1_score': 0.9493302271403612}
+Manual accuracy: 0.903974
+
